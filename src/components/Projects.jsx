@@ -9,11 +9,11 @@ const GithubIcon = ({ size = 16 }) => (
 
 const projects = [
   {
-    title: 'MHS — JPMorgan Chase',
-    subtitle: 'Cognizant — Current Client Project',
+    title: 'MHS — Enterprise Backend Services',
+    subtitle: 'Cognizant — Current Project',
     description:
-      'Working as a Java Developer on the MHS application for JPMorgan Chase, building and maintaining backend services and REST APIs with Java and Spring Boot, following enterprise banking standards for security, quality and reliability.',
-    tags: ['Java', 'Spring Boot', 'Microservices', 'REST APIs', 'Bitbucket', 'Jenkins', 'Jules CI/CD', 'Agile'],
+      'Working as a Java developer on the MHS application, building and maintaining backend services and REST APIs with Java and Spring Boot, following enterprise standards for security, quality and reliability.',
+    tags: ['Java', 'Spring Boot', 'Microservices', 'REST APIs', 'Agile'],
     github: null,
     live: null,
     emoji: '🏦',
@@ -23,8 +23,8 @@ const projects = [
     period: '2026 – Present · Cognizant',
     highlights: [
       'Develop and enhance Spring Boot services and RESTful APIs',
-      'Source control in Bitbucket; builds deployed via Jenkins and Jules CI/CD pipelines',
-      'Code reviews, defect fixes and release activities in Agile sprints with client teams',
+      'Own features end to end — design, implementation, unit testing and release support',
+      'Code reviews, defect fixes and release activities in Agile sprints with cross-functional teams',
     ],
   },
   {
@@ -133,7 +133,7 @@ export default function Projects({ darkMode }) {
             Featured <span className="gradient-text">Projects</span>
           </h2>
           <p className={`max-w-2xl mx-auto mb-6 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            Real projects I've built — from client work at JPMorgan Chase and an award-winning enterprise portal to a patented EV app.
+            Real projects I've built — from enterprise backend work at Cognizant and an award-winning enterprise portal to a patented EV app.
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full mx-auto" />
         </div>

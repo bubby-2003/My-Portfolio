@@ -55,8 +55,6 @@ const categories = [
     skills: [
       { name: 'Postman', level: 90, icon: '📬' },
       { name: 'Git & GitHub', level: 82, icon: '🔀' },
-      { name: 'Bitbucket', level: 78, icon: '🪣' },
-      { name: 'Jenkins & Jules CI/CD', level: 72, icon: '🚀' },
       { name: 'GitHub Copilot', level: 85, icon: '🤖' },
       { name: 'VS Code', level: 88, icon: '💻' },
       { name: 'Spring Tool Suite', level: 85, icon: '🌿' },
@@ -80,9 +78,6 @@ const techWall = [
   { name: 'Hibernate/JPA', bg: 'bg-purple-500', text: 'text-white' },
   { name: 'Postman', bg: 'bg-orange-600', text: 'text-white' },
   { name: 'Git', bg: 'bg-gray-700', text: 'text-white' },
-  { name: 'Bitbucket', bg: 'bg-blue-800', text: 'text-white' },
-  { name: 'Jenkins', bg: 'bg-red-700', text: 'text-white' },
-  { name: 'Jules CI/CD', bg: 'bg-slate-600', text: 'text-white' },
   { name: 'AWS CloudFront', bg: 'bg-amber-500', text: 'text-gray-900' },
   { name: 'GitHub Copilot', bg: 'bg-gray-900', text: 'text-white' },
   { name: 'VS Code', bg: 'bg-blue-700', text: 'text-white' },

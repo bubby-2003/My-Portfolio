@@ -31,7 +31,7 @@ export default function Footer({ darkMode }) {
 
           {/* Nav */}
           <div className="flex flex-wrap justify-center gap-3 sm:gap-5">
-            {['Home', 'About', 'Skills', 'Projects', 'Experience', 'Contact'].map(item => (
+            {['Home', 'About', 'Skills', 'Projects', 'Experience', 'Education', 'Contact'].map(item => (
               <a key={item} href={`#${item.toLowerCase()}`}
                 onClick={(e) => { e.preventDefault(); document.getElementById(item.toLowerCase())?.scrollIntoView({ behavior: 'smooth' }) }}
                 className={`text-sm nav-link transition-colors ${darkMode ? 'text-gray-500 hover:text-gray-300' : 'text-gray-400 hover:text-gray-700'}`}>
@@ -62,7 +62,7 @@ export default function Footer({ darkMode }) {
         </div>
 
         <div className={`text-center mt-8 pt-6 border-t text-xs ${darkMode ? 'border-gray-800 text-gray-600' : 'border-gray-100 text-gray-400'}`}>
-          © {new Date().getFullYear()} Venkat B M · Java Full Stack Developer @ Cognizant · Bright Spark Award 🏅 · Patent Holder 🏆 · Made with passion in Bangalore, India 🇮🇳
+          © {new Date().getFullYear()} Venkat B M · Software Developer @ Cognizant · Bright Spark Award 🏅 · Patent Holder 🏆 · Made with passion in Bangalore, India 🇮🇳
         </div>
       </div>
     </footer>

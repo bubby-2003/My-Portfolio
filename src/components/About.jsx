@@ -3,7 +3,6 @@ import { User, MapPin, Calendar, Briefcase, GraduationCap, Heart } from 'lucide-
 
 const stats = [
   { value: '2', label: 'Years Experience', icon: Briefcase },
-  { value: '1.5', label: 'Years at Cognizant', icon: Calendar },
   { value: '1', label: 'Patent Published', icon: Heart },
   { value: '9.47', label: 'CGPA (B.Tech)', icon: User },
 ]
@@ -45,8 +44,8 @@ export default function About({ darkMode }) {
               <h3 className={`text-xl font-bold mb-4 ${darkMode ? 'text-white' : 'text-gray-900'}`}>A bit about myself</h3>
               <p className={`leading-relaxed mb-4 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
                 I'm <span className="font-semibold text-indigo-500">Venkat B M</span>, a Java Full Stack Developer with
-                2 years of experience. I work as a <span className="font-semibold">Programmer Analyst at Cognizant</span> (promoted July 2026),
-                currently a Java Developer for a JPMorgan Chase engagement, and before that I completed a 6-month Full Stack
+                2 years of experience. I work as a <span className="font-semibold">Software Developer at Cognizant</span> (promoted December 2026),
+                building enterprise backend services with Java and Spring Boot, and before that I completed a 6-month Full Stack
                 Developer internship at Capgemini. I specialise in Java, Spring Boot, microservices and React.js — building secure,
                 scalable RESTful APIs and the UIs on top of them.
               </p>
@@ -59,8 +58,8 @@ export default function About({ darkMode }) {
 
             {[
               { icon: MapPin, label: 'Location', value: 'Bangalore, India' },
-              { icon: Briefcase, label: 'Current Role', value: 'Programmer Analyst @ Cognizant (Java Developer, JPMC)' },
-              { icon: Calendar, label: 'Experience', value: '2 Years (1.5 yrs Cognizant + 6-month Capgemini internship)' },
+              { icon: Briefcase, label: 'Current Role', value: 'Software Developer @ Cognizant (Java Backend)' },
+              { icon: Calendar, label: 'Experience', value: '2 Years (Cognizant + Capgemini internship)' },
               { icon: GraduationCap, label: 'Education', value: 'B.Tech CSE — Presidency University (9.47 CGPA)' },
             ].map(({ icon: Icon, label, value }) => (
               <div key={label} className={`flex items-center gap-4 p-4 rounded-xl border transition-all duration-200 ${
@@ -79,7 +78,7 @@ export default function About({ darkMode }) {
 
           {/* Right */}
           <div className={`section-hidden ${visible ? 'section-visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
-            <div className="grid grid-cols-2 gap-3 mb-8">
+            <div className="grid grid-cols-2 gap-3 mb-8 [&>*:last-child:nth-child(odd)]:col-span-2">
               {stats.map(({ value, label, icon: Icon }) => (
                 <div key={label} className={`p-6 rounded-2xl text-center glow-card border ${
                   darkMode ? 'bg-gray-800/50 border-gray-700' : 'bg-white border-gray-100 shadow-sm'

@@ -30,7 +30,7 @@ export default function Awards({ darkMode }) {
   }, [preview])
 
   return (
-    <section id="awards" ref={ref} className={`py-24 ${darkMode ? 'bg-gray-900' : 'bg-gray-50'}`}>
+    <section id="awards" ref={ref} className={`py-24 ${darkMode ? 'bg-gray-950' : 'bg-white'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className={`text-center mb-12 section-hidden ${visible ? 'section-visible' : ''}`}>

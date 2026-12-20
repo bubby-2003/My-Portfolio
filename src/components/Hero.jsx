@@ -3,6 +3,7 @@ import { ArrowDown, Mail, ExternalLink, Download } from 'lucide-react'
 import venkatPhoto from '../assets/venkat-profile.webp'
 
 const roles = [
+  'Software Developer',
   'Java Full Stack Developer',
   'Java & Spring Boot Developer',
   'Microservices Developer',
@@ -119,7 +120,7 @@ export default function Hero({ darkMode }) {
 
             <p className={`text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-7 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
               Java Full Stack Developer with <span className="font-semibold text-indigo-500">2 years</span> of experience —
-              1.5 years as a Programmer Analyst at <span className="font-semibold text-indigo-500">Cognizant</span> and a
+              currently a Software Developer at <span className="font-semibold text-indigo-500">Cognizant</span> and a
               6-month internship at <span className="font-semibold text-indigo-500">Capgemini</span>. Skilled in Java, Spring Boot,
               microservices &amp; React.js. <span className="font-semibold text-amber-500">Bright Spark Award</span> winner and{' '}
               <span className="font-semibold text-purple-500">Patent Holder</span> 🏆
