@@ -9,8 +9,27 @@ const GithubIcon = ({ size = 16 }) => (
 
 const projects = [
   {
-    title: 'CIB Client Resource Onboarding Portal',
-    subtitle: 'Cognizant — Live Production Project',
+    title: 'MHS — JPMorgan Chase',
+    subtitle: 'Cognizant — Current Client Project',
+    description:
+      'Working as a Java Developer on the MHS application for JPMorgan Chase, building and maintaining backend services and REST APIs with Java and Spring Boot, following enterprise banking standards for security, quality and reliability.',
+    tags: ['Java', 'Spring Boot', 'Microservices', 'REST APIs', 'Bitbucket', 'Jenkins', 'Jules CI/CD', 'Agile'],
+    github: null,
+    live: null,
+    emoji: '🏦',
+    gradient: 'from-sky-500 to-blue-600',
+    featured: true,
+    current: true,
+    period: '2026 – Present · Cognizant',
+    highlights: [
+      'Develop and enhance Spring Boot services and RESTful APIs',
+      'Source control in Bitbucket; builds deployed via Jenkins and Jules CI/CD pipelines',
+      'Code reviews, defect fixes and release activities in Agile sprints with client teams',
+    ],
+  },
+  {
+    title: 'OnBoardIQ — CIB Onboarding Portal',
+    subtitle: 'Cognizant — Live Production · 🏅 Bright Spark Award',
     description:
       'An enterprise-grade, end-to-end automated workflow portal built at Cognizant for the CIB Line of Business. Replaced manual email/Excel-based onboarding with a centralized platform supporting a 15-stage lifecycle, role-based access control, document generation, PII masking, and real-time analytics.',
     tags: ['Java', 'Spring Boot', 'React.js', 'Spring Security', 'MySQL', 'REST APIs', 'AWS CloudFront', 'Role-Based Access'],
@@ -20,8 +39,9 @@ const projects = [
     gradient: 'from-emerald-500 to-teal-500',
     featured: true,
     production: true,
-    period: '2025 – Present · Cognizant',
+    period: '2025 – 2026 · Cognizant',
     highlights: [
+      'Recognised with the Bright Spark Award (H1-2026) — appreciated by Markets leadership',
       '15-stage onboarding lifecycle with multi-role workflow automation (PMO, SL Lead, SL PM, MDU Lead, IDRF Team)',
       'Role-based PII masking — sensitive data hidden/masked based on user role and lifecycle stage',
       'Excel upload engine with reconciliation, duplicate conflict resolution, and data validation',
@@ -30,7 +50,7 @@ const projects = [
   },
   {
     title: 'Vehicle Service Booking System',
-    subtitle: 'VSBS — Full Stack Project',
+    subtitle: 'Cognizant PAT Training Project',
     description:
       'A full-stack vehicle service booking platform with a React frontend and Spring Boot REST API backend. Features secure user login, booking management, admin operations with role-based access control (RBAC), and MySQL persistence via Hibernate/JPA.',
     tags: ['React', 'Java', 'Spring Boot', 'Spring Security', 'Spring Data JPA', 'MySQL', 'Axios', 'Postman'],
@@ -49,7 +69,7 @@ const projects = [
   },
   {
     title: 'Hospital Management System',
-    subtitle: 'Full Stack — Microservices Architecture',
+    subtitle: 'Capgemini Internship Project — Microservices',
     description:
       'A full-stack online Hospital Management System built with React and Java Spring Boot microservices. Enables end-to-end hospital operations including patient appointment booking, doctor scheduling, and overall hospital administration through a clean, responsive web interface.',
     tags: ['React', 'Java', 'Spring Boot', 'Microservices', 'REST APIs', 'Spring Security', 'MySQL', 'Axios'],
@@ -58,7 +78,7 @@ const projects = [
     emoji: '🏥',
     gradient: 'from-rose-500 to-pink-500',
     featured: true,
-    period: '2025 – 2026',
+    period: 'Feb 2025 – Jul 2025 · Capgemini',
     highlights: [
       'Patient appointment booking and doctor schedule management',
       'Microservices architecture for scalability and separation of concerns',
@@ -113,7 +133,7 @@ export default function Projects({ darkMode }) {
             Featured <span className="gradient-text">Projects</span>
           </h2>
           <p className={`max-w-2xl mx-auto mb-6 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            Real projects I've built — from a patented EV app to full-stack enterprise systems.
+            Real projects I've built — from client work at JPMorgan Chase and an award-winning enterprise portal to a patented EV app.
           </p>
           <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full mx-auto" />
         </div>
@@ -139,7 +159,12 @@ export default function Projects({ darkMode }) {
                     <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" /> Live
                   </span>
                 )}
-                {project.featured && !project.patent && !project.production && (
+                {project.current && (
+                  <span className="px-2 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-lg flex items-center gap-1">
+                    <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" /> Current
+                  </span>
+                )}
+                {project.featured && !project.patent && !project.production && !project.current && (
                   <span className="px-2 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg">
                     Featured
                   </span>

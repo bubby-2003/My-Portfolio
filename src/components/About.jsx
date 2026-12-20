@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import { User, MapPin, Calendar, Briefcase, GraduationCap, Heart } from 'lucide-react'
 
 const stats = [
-  { value: '1+', label: 'Year at Cognizant', icon: Briefcase },
-  { value: '2', label: 'Projects Built', icon: GraduationCap },
-  { value: '1', label: 'Patent Filed', icon: Heart },
+  { value: '2', label: 'Years Experience', icon: Briefcase },
+  { value: '1.5', label: 'Years at Cognizant', icon: Calendar },
+  { value: '1', label: 'Patent Published', icon: Heart },
   { value: '9.47', label: 'CGPA (B.Tech)', icon: User },
 ]
 
@@ -44,10 +44,11 @@ export default function About({ darkMode }) {
             }`}>
               <h3 className={`text-xl font-bold mb-4 ${darkMode ? 'text-white' : 'text-gray-900'}`}>A bit about myself</h3>
               <p className={`leading-relaxed mb-4 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-                I'm <span className="font-semibold text-indigo-500">Venkat B M</span>, a passionate Full Stack Developer
-                currently working as a <span className="font-semibold">Programmer Analyst at Cognizant</span> (promoted July 31, 2026),
-                with 1+ year of industry experience.
-                I specialise in Java, Spring Boot, and microservices — building secure, scalable RESTful APIs.
+                I'm <span className="font-semibold text-indigo-500">Venkat B M</span>, a Java Full Stack Developer with
+                2 years of experience. I work as a <span className="font-semibold">Programmer Analyst at Cognizant</span> (promoted July 2026),
+                currently a Java Developer for a JPMorgan Chase engagement, and before that I completed a 6-month Full Stack
+                Developer internship at Capgemini. I specialise in Java, Spring Boot, microservices and React.js — building secure,
+                scalable RESTful APIs and the UIs on top of them.
               </p>
               <p className={`leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
                 I'm also a <span className="font-semibold text-purple-500">Patent Holder</span> — I filed and published a patent for an
@@ -58,8 +59,8 @@ export default function About({ darkMode }) {
 
             {[
               { icon: MapPin, label: 'Location', value: 'Bangalore, India' },
-              { icon: Briefcase, label: 'Current Role', value: 'Programmer Analyst @ Cognizant' },
-              { icon: Calendar, label: 'Experience', value: '1+ Year Industry Experience' },
+              { icon: Briefcase, label: 'Current Role', value: 'Programmer Analyst @ Cognizant (Java Developer, JPMC)' },
+              { icon: Calendar, label: 'Experience', value: '2 Years (1.5 yrs Cognizant + 6-month Capgemini internship)' },
               { icon: GraduationCap, label: 'Education', value: 'B.Tech CSE — Presidency University (9.47 CGPA)' },
             ].map(({ icon: Icon, label, value }) => (
               <div key={label} className={`flex items-center gap-4 p-4 rounded-xl border transition-all duration-200 ${
@@ -90,6 +91,20 @@ export default function About({ darkMode }) {
                   <div className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>{label}</div>
                 </div>
               ))}
+            </div>
+
+            {/* Award highlight */}
+            <div className={`p-5 rounded-2xl border mb-4 ${
+              darkMode ? 'bg-amber-900/20 border-amber-700/40' : 'bg-amber-50 border-amber-200'
+            }`}>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="text-2xl">🏅</span>
+                <span className={`font-bold text-sm ${darkMode ? 'text-amber-300' : 'text-amber-700'}`}>Bright Spark Award — Cognizant</span>
+              </div>
+              <p className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+                <span className="font-semibold">H1-2026 Awards, ADM &amp; Digital Engineering</span> — for ownership and quality
+                delivery of the OnBoardIQ onboarding portal, now live in production.
+              </p>
             </div>
 
             {/* Patent highlight */}

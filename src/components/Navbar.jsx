@@ -7,6 +7,7 @@ const navLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Awards', href: '#awards' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -82,7 +83,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
             {/* Resume download — hidden on mobile */}
             <a
               href="/My-Portfolio/VenkatBM_Resume.pdf"
-              download="VenkatBM_Resume.pdf"
+              download="Venkat_BM_Java_Full_Stack_Developer_Resume.pdf"
               className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-gradient-to-r from-green-500 to-emerald-600 text-white hover:from-green-600 hover:to-emerald-700 shadow-md transition-all duration-300 hover:scale-105"
             >
               <Download size={13} /> Resume

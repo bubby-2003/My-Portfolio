@@ -1,12 +1,13 @@
 import { useState, useEffect, useRef } from 'react'
 import { ArrowDown, Mail, ExternalLink, Download } from 'lucide-react'
-import venkatPhoto from '../assets/venkat.jpg'
+import venkatPhoto from '../assets/venkat-profile.webp'
 
 const roles = [
-  'Full Stack Developer',
-  'Java & Spring Boot Dev',
-  'Backend Developer',
+  'Java Full Stack Developer',
+  'Java & Spring Boot Developer',
+  'Microservices Developer',
   'React Developer',
+  'Bright Spark Award Winner 🏅',
   'Patent Holder 🏆',
 ]
 
@@ -117,9 +118,11 @@ export default function Hero({ darkMode }) {
             </h2>
 
             <p className={`text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-7 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-              Programmer Analyst at <span className="font-semibold text-indigo-500">Cognizant</span> with
-              1+ year of industry experience at Cognizant. Expert in Java, Spring Boot &amp; microservices.
-              Also a <span className="font-semibold text-purple-500">Patent Holder</span> 🏆
+              Java Full Stack Developer with <span className="font-semibold text-indigo-500">2 years</span> of experience —
+              1.5 years as a Programmer Analyst at <span className="font-semibold text-indigo-500">Cognizant</span> and a
+              6-month internship at <span className="font-semibold text-indigo-500">Capgemini</span>. Skilled in Java, Spring Boot,
+              microservices &amp; React.js. <span className="font-semibold text-amber-500">Bright Spark Award</span> winner and{' '}
+              <span className="font-semibold text-purple-500">Patent Holder</span> 🏆
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start mb-10">
@@ -131,7 +134,7 @@ export default function Hero({ darkMode }) {
               </button>
               <a
                 href="/My-Portfolio/VenkatBM_Resume.pdf"
-                download="VenkatBM_Resume.pdf"
+                download="Venkat_BM_Java_Full_Stack_Developer_Resume.pdf"
                 className="flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-green-500 to-emerald-600 text-white hover:from-green-600 hover:to-emerald-700 shadow-lg shadow-green-500/30 hover:shadow-green-500/50 transition-all duration-300 hover:-translate-y-0.5"
               >
                 <Download size={15} /> Resume
